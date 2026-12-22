@@ -6,6 +6,10 @@ SideRead is a Zotero plugin for reading papers in another language. It shows a f
 
 Translation runs through **Claude Code** or **Codex (ChatGPT)** on your own computer, with your own account. SideRead has no server and is free.
 
+### [⬇ Download the plugin](../../releases/latest)
+
+Under Assets, choose `sideread-<version>.xpi`, then follow [Install](#install). You do not need the source code.
+
 ![SideRead in Zotero: the PDF on the left, translated paragraphs on the right, one with a highlight and a note](docs/screenshot.png)
 
 *Illustration. The sample article and its translation were written for this page and are not actual translation output.*
@@ -36,7 +40,7 @@ The ChatGPT or Claude desktop app alone may not be enough. The `codex` or `claud
 
 ## Install
 
-1. Download the latest `.xpi` from [Releases](../../releases). In Firefox, right-click and choose Save Link As.
+1. On the [latest release page](../../releases/latest), download `sideread-<version>.xpi` under Assets. The `Source code` files cannot be installed. In Firefox, right-click and choose Save Link As.
 2. In Zotero, open Tools → Plugins, click the gear, and choose Install Plugin From File.
 3. Open the SideRead page in Zotero settings, choose an engine, and click Test connection.
 

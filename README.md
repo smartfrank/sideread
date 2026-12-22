@@ -6,6 +6,10 @@
 
 翻譯由你電腦上的 **Claude Code** 或 **Codex（ChatGPT）** 執行，使用你自己的帳號。SideRead 本身沒有伺服器，也不收費。
 
+### [⬇ 下載安裝檔](../../releases/latest)
+
+在下載頁的 Assets 選 `sideread-版本號.xpi`，再依照[安裝步驟](#安裝)加入 Zotero。不需要下載原始碼。
+
 ![Zotero 中的 SideRead：左邊是 PDF，右邊是逐段譯文，其中一段有重點和筆記](docs/screenshot.png)
 
 *示意畫面。範例文章和譯文為說明用途撰寫，不是實際的翻譯輸出。*
@@ -36,7 +40,7 @@
 
 ## 安裝
 
-1. 到 [Releases](../../releases) 下載最新的 `.xpi` 檔。用 Firefox 下載時，請按右鍵選「另存連結」。
+1. 到[最新版下載頁](../../releases/latest)，在 Assets 下載 `sideread-版本號.xpi`。`Source code` 是原始碼，不能安裝。用 Firefox 下載時，請按右鍵選「另存連結」。
 2. 在 Zotero 開啟「工具 → 外掛」，按齒輪，選「從檔案安裝外掛」。
 3. 開啟 Zotero 設定的 SideRead 頁，選擇翻譯引擎，按「測試連線」。
 
