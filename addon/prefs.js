@@ -1,0 +1,13 @@
+pref("extensions.sideread.engine", "claude");
+pref("extensions.sideread.claudePath", "");
+pref("extensions.sideread.model", "sonnet");
+pref("extensions.sideread.codexPath", "");
+pref("extensions.sideread.codexModel", "");
+pref("extensions.sideread.targetLang", "zh-TW");
+pref("extensions.sideread.glossary", "");
+pref("extensions.sideread.translateReferences", false);
+pref("extensions.sideread.autoStart", true);
+pref("extensions.sideread.concurrency", 2);
+pref("extensions.sideread.panelWidth", 420);
+pref("extensions.sideread.showSource", false);
+pref("extensions.sideread.follow", true);

@@ -1,0 +1,40 @@
+name: 問題回報 / Bug report
+description: 功能異常或翻譯沒有出現 / Something does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 請勿貼上密碼、API 金鑰或未公開的論文內容。Do not include passwords, API keys or unpublished text.
+  - type: textarea
+    id: what
+    attributes:
+      label: 發生了什麼事 / What happened
+      description: 包含操作步驟，以及面板或「測試連線」顯示的訊息。Include the steps and any message shown.
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: 翻譯引擎 / Engine
+      options: [Claude Code, ChatGPT (Codex)]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 作業系統 / Operating system
+      options: [Windows, macOS, Linux]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: 版本 / Versions
+      placeholder: Zotero 10.0.11, SideRead 0.2.0, codex 或 claude --version
+    validations:
+      required: true
+  - type: textarea
+    id: pdf
+    attributes:
+      label: PDF
+      description: 如果只發生在特定論文，請提供公開連結。If it only happens with one paper, link to a public copy.

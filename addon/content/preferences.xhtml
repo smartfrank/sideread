@@ -1,0 +1,55 @@
+<html:div id="sideread-prefs" xmlns:html="http://www.w3.org/1999/xhtml" style="display:flex;flex-direction:column;gap:14px;max-width:620px">
+	<html:div>
+		<html:label for="sideread-engine" data-sr="engine"/>
+		<html:select id="sideread-engine" preference="extensions.sideread.engine" style="margin-inline-start:8px">
+			<html:option value="claude">Claude Code</html:option>
+			<html:option value="codex">ChatGPT (Codex)</html:option>
+		</html:select>
+	</html:div>
+	<html:div data-engine="claude">
+		<html:label for="sideread-model" data-sr="model"/>
+		<html:select id="sideread-model" preference="extensions.sideread.model" style="margin-inline-start:8px">
+			<html:option value="haiku">Haiku</html:option>
+			<html:option value="sonnet">Sonnet</html:option>
+			<html:option value="opus">Opus</html:option>
+		</html:select>
+	</html:div>
+	<html:div data-engine="codex">
+		<html:label for="sideread-codex-model" data-sr="model"/>
+		<html:input id="sideread-codex-model" type="text" preference="extensions.sideread.codexModel" style="margin-inline-start:8px;width:220px"/>
+		<html:div data-sr="codexModelHint" style="margin-top:4px;color:var(--fill-secondary)"/>
+	</html:div>
+	<html:div data-engine="claude">
+		<html:label for="sideread-path" data-sr="claudePath"/>
+		<html:input id="sideread-path" type="text" preference="extensions.sideread.claudePath" style="display:block;width:100%;box-sizing:border-box;margin-top:4px"/>
+		<html:div data-sr="claudePathHint" style="margin-top:4px;color:var(--fill-secondary)"/>
+	</html:div>
+	<html:div data-engine="codex">
+		<html:label for="sideread-codex-path" data-sr="codexPath"/>
+		<html:input id="sideread-codex-path" type="text" preference="extensions.sideread.codexPath" style="display:block;width:100%;box-sizing:border-box;margin-top:4px"/>
+		<html:div data-sr="codexPathHint" style="margin-top:4px;color:var(--fill-secondary)"/>
+	</html:div>
+	<html:div>
+		<html:button id="sideread-test" data-sr="test"/>
+		<html:span id="sideread-test-result" role="status" style="margin-inline-start:8px"/>
+	</html:div>
+	<html:div>
+		<html:label for="sideread-lang" data-sr="targetLang"/>
+		<html:select id="sideread-lang" preference="extensions.sideread.targetLang" style="margin-inline-start:8px">
+			<html:option value="zh-TW">繁體中文（台灣）</html:option>
+			<html:option value="zh-CN">简体中文</html:option>
+			<html:option value="en">English</html:option>
+			<html:option value="ja">日本語</html:option>
+			<html:option value="ko">한국어</html:option>
+		</html:select>
+	</html:div>
+	<html:div>
+		<html:label for="sideread-glossary" data-sr="glossary"/>
+		<html:textarea id="sideread-glossary" rows="7" preference="extensions.sideread.glossary" placeholder="trace tree = 軌跡樹" style="display:block;width:100%;box-sizing:border-box;margin-top:4px"/>
+		<html:div data-sr="glossaryHint" style="margin-top:4px;color:var(--fill-secondary)"/>
+	</html:div>
+	<html:label><html:input type="checkbox" preference="extensions.sideread.autoStart"/> <html:span data-sr="autoStart"/></html:label>
+	<html:label><html:input type="checkbox" preference="extensions.sideread.translateReferences"/> <html:span data-sr="translateReferences"/></html:label>
+	<html:div data-engine="claude" data-sr="privacyClaude" style="color:var(--fill-secondary)"/>
+	<html:div data-engine="codex" data-sr="privacyCodex" style="color:var(--fill-secondary)"/>
+</html:div>
